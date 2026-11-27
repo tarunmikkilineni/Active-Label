@@ -4,7 +4,7 @@
 **Project:** 10  
 **Team:** Tarun Mikkilineni, Hitesh Venkat Sai M, Vijay Kumar Reddy M  
 **Status:** Initial proposal (planned work, not measured results)  
-**Requirements basis:** GenAI Projects DSC 120B Revised Product Requirements, Project 10, pp. 28–30.
+**Requirements basis:** GenAI Projects DSC 120B Revised Product Requirements, Project 10.
 
 ## 1. Problem statement
 Image classifiers require labeled examples, but manual annotation is costly and time-consuming. Randomly selecting images may spend limited annotation resources on redundant examples. ActiveLabel will investigate whether uncertainty and diversity-based selection improve classification performance per acquired label compared with random selection.
